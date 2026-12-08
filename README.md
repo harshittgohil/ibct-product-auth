@@ -40,14 +40,6 @@ ChainAuth/
 
 `0x2E0Ed03EC0AbF0AB136C7914607776EeBD120943`
 
-## Team
-
-| Name | Roll No. | SAP ID |
-|---|---|---|
-| [Name 1] | [Roll] | [SAP ID] |
-| [Name 2] | [Roll] | [SAP ID] |
-| [Name 3] | [Roll] | [SAP ID] |
-| [Name 4] | [Roll] | [SAP ID] |
 
 ## Security note
 
